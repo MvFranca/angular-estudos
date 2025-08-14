@@ -1,0 +1,9 @@
+.content_pages {
+  max-width: 75rem;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin: 0 auto;
+}

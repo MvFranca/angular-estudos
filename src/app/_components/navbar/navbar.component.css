@@ -1,0 +1,66 @@
+.navbar_container {
+  width: 100vw;
+  height: 5.4rem;
+  background: linear-gradient(90deg, #744B88, #9A67B5);
+  padding: 0 1rem;
+  margin-bottom: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.navbar_content {
+  display: flex;
+  width: 100%;
+  max-width: 75rem;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.title {
+  color: white;
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+
+nav {
+  display: flex;
+  gap: 3.5rem;
+}
+
+nav a {
+  color: #FFF;
+  text-decoration: none;
+  font-size: 1.1rem;
+  position: relative;
+  padding: 0.3rem 0;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #FFD369;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  left: 0;
+  bottom: 0;
+  background-color: #FFD369;
+  transition: width 0.3s ease;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+nav a.active {
+  color: #FFD369;
+}
+
+nav a.active::after {
+  width: 100%;
+}
