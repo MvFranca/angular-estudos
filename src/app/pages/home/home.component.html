@@ -1,0 +1,12 @@
+<div *ngIf="carregando">Carregando provas...</div>
+<div *ngIf="erro" class="erro">{{ erro }}</div>
+
+<div class="cards-grid" *ngIf="!carregando && !erro">
+  <app-exam-card
+    *ngFor="let p of exams"
+    [title]="p.title"
+    [year]="p.year"
+    [disciplines]="p.disciplines"
+    [languages]="p.languages"
+  ></app-exam-card>
+</div>

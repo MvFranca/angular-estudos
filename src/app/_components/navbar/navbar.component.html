@@ -1,0 +1,19 @@
+<header class="navbar_container">
+  <div class="navbar_content">
+    <div class="navbar_left">
+      <h2 class="title">{{ name }}</h2>
+    </div>
+
+    <div class="menu_toggle" (click)="isMenuOpen = !isMenuOpen">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <nav [class.open]="isMenuOpen">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Home</a>
+      <a routerLink="/contato" routerLinkActive="active">Contato</a>
+      <a routerLink="/sobre" routerLinkActive="active">Sobre</a>
+    </nav>
+  </div>
+</header>
