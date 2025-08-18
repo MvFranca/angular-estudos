@@ -1,20 +1,20 @@
 <div class="card">
   <div class="card-header">
-    <h2>{{ title }}</h2>
-    <span class="year">{{ year }}</span>
+    <h2>{{ exam.title }}</h2>
+    <span class="year">{{ exam.year }}</span>
   </div>
 
   <div class="card-section">
     <strong>Disciplinas:</strong>
     <ul>
-      <li *ngFor="let d of disciplines">{{ d.label }}</li>
+      <li *ngFor="let d of exam.disciplines">{{ d.label }}</li>
     </ul>
   </div>
 
   <div class="card-section">
     <strong>Idiomas:</strong>
     <ul>
-      <li *ngFor="let l of languages">{{ l.label }}</li>
+      <li *ngFor="let l of exam.languages">{{ l.label }}</li>
     </ul>
   </div>
 </div>

@@ -1,12 +1,15 @@
-<div *ngIf="carregando">Carregando provas...</div>
-<div *ngIf="erro" class="erro">{{ erro }}</div>
+<div *ngIf="state().loading">Carregando...</div>
 
-<div class="cards-grid" *ngIf="!carregando && !erro">
+<div *ngIf="state().error">{{ state().error }}</div>
+
+<div *ngIf="!state().loading && !state().error"  class="cards-grid">
   <app-exam-card
-    *ngFor="let p of exams"
-    [title]="p.title"
-    [year]="p.year"
-    [disciplines]="p.disciplines"
-    [languages]="p.languages"
-  ></app-exam-card>
+    *ngFor="let exam of state().data"
+    [exam]="exam"
+
+    >
+  </app-exam-card>
 </div>
+
+<!-- Exemplo de botão para recarregar -->
+<button (click)="reload()">Recarregar</button>

@@ -8,6 +8,6 @@ import { RouterModule } from '@angular/router';
   styleUrls: ['./navbar.component.css'],
 })
 export class NavbarComponent {
-  name = 'Framework';
+  name = 'Framework Enem';
   isMenuOpen = false;
 }

@@ -13,5 +13,5 @@ import { FormComponent } from './_components/form/form.component';
   styleUrl: './app.component.css',
 })
 export class AppComponent {
-  title = 'aula-kipper';
+  title = 'Framework-Enem';
 }
